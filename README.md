@@ -73,9 +73,9 @@ The collaboration focuses on the optimal integration of Distributed Generation (
 
 - **Er. Om Prakash Jaiswal**
   
-Department of Electrical Engineering  
-Institute of Engineering, Purwanchal Campus  
-Tribhuvan University, Nepal
+  Department of Electrical Engineering  
+  Institute of Engineering, Purwanchal Campus  
+  Tribhuvan University, Nepal
 - **Er. Saroj Kumar Sah**
 
   Nepal Electricity Authority (NEA), Janakpur Distribution Center (DCS)
