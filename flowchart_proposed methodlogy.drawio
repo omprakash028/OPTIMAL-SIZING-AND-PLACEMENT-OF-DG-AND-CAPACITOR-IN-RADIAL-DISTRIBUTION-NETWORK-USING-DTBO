@@ -1,0 +1,199 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="o84D1HxeU1Y4mm2RfOXl">
+    <mxGraphModel dx="1942" dy="918" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="Start" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="Literature Review&amp;nbsp;&lt;div&gt;and&amp;nbsp;&lt;/div&gt;&lt;div&gt;Problem Identification&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="110" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-3" edge="1" parent="1" source="_CykUTWJgGJTvK_Oe_XX-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="189.5" y="40" as="sourcePoint" />
+            <mxPoint x="190" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="System Modelling&lt;div&gt;and&amp;nbsp;&lt;/div&gt;&lt;div&gt;Data Collection&amp;nbsp;&lt;/div&gt;&lt;div&gt;of&amp;nbsp;&lt;/div&gt;&lt;div&gt;11 kV Pidari Feeder&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="110" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="189.57" y="139" />
+            </Array>
+            <mxPoint x="189.57" y="159" as="sourcePoint" />
+            <mxPoint x="189.57" y="179" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="Load Flow Analysis&lt;div&gt;(BFS Method for high R/X ratio distribution feeder)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="110" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="Problem Formulation" vertex="1">
+          <mxGeometry height="40" width="160" x="110" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="Objective Function : Minimize P_loss" vertex="1">
+          <mxGeometry height="60" width="150" x="110" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="189.81" y="260" as="sourcePoint" />
+            <mxPoint x="189.81" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="189.81" y="360" as="sourcePoint" />
+            <mxPoint x="189.81" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="189.81" y="420" as="sourcePoint" />
+            <mxPoint x="189.81" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="184.9" y="500" as="sourcePoint" />
+            <mxPoint x="184.9" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="175" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="510" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519.88" y="50" as="sourcePoint" />
+            <mxPoint x="519.88" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="DTBO-based Optimization" vertex="1">
+          <mxGeometry height="70" width="140" x="450" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519.81" y="140" as="sourcePoint" />
+            <mxPoint x="519.81" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="365" y="160" as="sourcePoint" />
+            <mxPoint x="675" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="Base Case&lt;div&gt;(No Capacitor or DG)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="80" x="325" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="&lt;div&gt;Capacitor only (Optimal placement of Capacitor)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="80" x="435" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="DG only&lt;div&gt;(Optimal solar PV placement)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="80" x="535" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="&lt;div&gt;DG + Capacitor (Combined optimal placement)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="80" x="635" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="364.68" y="160" as="sourcePoint" />
+            <mxPoint x="364.68" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="474.86" y="160" as="sourcePoint" />
+            <mxPoint x="474.86" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="575" y="160" as="sourcePoint" />
+            <mxPoint x="575" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="674.78" y="160" as="sourcePoint" />
+            <mxPoint x="674.78" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-33" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="365" y="260" as="sourcePoint" />
+            <mxPoint x="675" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="364.85" y="240" as="sourcePoint" />
+            <mxPoint x="364.85" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="475" y="240" as="sourcePoint" />
+            <mxPoint x="475" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="575" y="240" as="sourcePoint" />
+            <mxPoint x="575" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="674.78" y="240" as="sourcePoint" />
+            <mxPoint x="674.78" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519" y="260" as="sourcePoint" />
+            <mxPoint x="519" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="&lt;div&gt;Techinical Performacne Evaluation&lt;/div&gt;&lt;div&gt;(Voltage profile and total active power loss comparison for all cases)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="395" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519" y="350" as="sourcePoint" />
+            <mxPoint x="519" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="&lt;div&gt;Cost-Benefit Analysis&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="440" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="519" y="410" as="sourcePoint" />
+            <mxPoint x="519" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;labelBackgroundColor=none;" value="&lt;div&gt;Optimal DG and Capacitor placement and Sizing&lt;/div&gt;&lt;div&gt;for 11 kV Pidari feeder&amp;nbsp;&lt;/div&gt;&lt;div&gt;(based on both technical and economic analysis)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="395" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-45" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;labelBackgroundColor=none;rounded=0;" value="End" vertex="1">
+          <mxGeometry height="20" width="45" x="495" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-46" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="500" as="sourcePoint" />
+            <mxPoint x="520" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_CykUTWJgGJTvK_Oe_XX-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;textOpacity=0;opacity=0;" value="" vertex="1">
+          <mxGeometry height="521" width="625" x="96" y="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
