@@ -63,15 +63,23 @@ The optimization framework is evaluated under four operating scenarios:
 - Voltage profile improvement.
 - Distribution system performance enhancement.
 
-## Author
+## Collaborative Research Work
 
-**Er. Om Prakash Jaiswal**
+This project is a collaborative research work carried out by **Er. Om Prakash Jaiswal** and **Er. Saroj Kumar Sah (level 7), Nepal Electricity Authority (NEA), Janakpur Distribution Center (DCS)**, as part of the thesis research work.
 
-Department of Electrical Engineering  
-Institute of Engineering, Purwanchal Campus  
-Tribhuvan University, Nepal
+The collaboration focuses on the optimal integration of Distributed Generation (DG) units and capacitor banks in radial distribution networks to improve voltage profiles and minimize power losses.
 
-## Research Paper
+## Contributors
+
+- **Er. Om Prakash Jaiswal**
+  Department of Electrical Engineering  
+  Institute of Engineering, Purwanchal Campus  
+  Tribhuvan University, Nepal
+- **Er. Saroj Kumar Sah**
+  Nepal Electricity Authority (NEA), Janakpur Distribution Center (DCS)
+
+
+## Conference Paper
 
 **Title:** Optimal Sizing and Placement of DG and Capacitor in Radial Distribution Network Using Driving Training-Based Optimization (DTBO).
 
